@@ -1,25 +1,31 @@
-## Description
+# Introduction
 
-My name is Diremu Adebanjo. I am a Computer Science student at Landmark University.   
+Hi, My name is Diremu and i'm a full stack developer with 3 years of experience in frontend development and 2 years in backend development. I am also a graduate of Computer Science from Landmark university (Nov 2026) and i'm happy to help.
 
-### Experience
-I have taken part in an internship that creates exposure to web technologies such as React, Git, HTML, CSS, and JavaScript. I also had the opportunity to learn how to collaborate with others.  
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Diremu&label=Profile views&color=0e75b6&style=flat" alt="Diremu" /> </p>
 
-- 🔭 I’m currently delving into the Backend and its technologies  
-- 🌱 I’m currently learning Intermediate React, TypeScript and DSA 
-- 👯 I am currently undertaking an internship position.  However, I am still open to future opportunities
-- ✨ I am on my way to becoming a FullStack Engineer.  
-- 📫 How to reach me: cursed_line (Reddit), dbax_jr (discord), Diremu Adebanjo (LinkedIn)  
+## About Me
+I started my dev journey learning how to build basic pages with HTML and design buttons and text. 3 years later and I've moved from that to designing full stack apps and handling real user workload. I've partaken in several internships so I understand the art of collaboration and effective communication within a team. I'm currently learning the following techs to improve myself:
 
-### Skills
-This are the hard skills i have learnt over time.
-- HTML
-- CSS
-- Javascript
-- SQL
-- Postgres
-  
-### My Statistics
-<p>
-  <img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=diremu&" alt="Diremu's Streak Count" />
+- I'm currently learning SASS to expand my CSS knowledge.
+- I also recently learnt how to use GitHub Actions in my CI/CD pipeline.
+- Check out my **[journey here](https://drive.google.com/file/d/1oX_8DvIO0CCHH13WljvOJ3spQsU4ZE2o/view?usp=sharing)**
+
+## Languages and Tools
+<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/bootstrap" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bootstrap" alt="bootstrap" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/gulp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=gulp" alt="gulp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/redux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=redux" alt="redux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sass" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=sass" alt="sass" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a></p>
+
+## Socials
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://github.com/Diremu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Diremu" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/Diremu Adebanjo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Diremu Adebanjo" height="30" width="40" /></a>
 </p>
+
+
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Diremu&show_icons=true&locale=en&layout=compact" alt="Diremu" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Diremu&show_icons=true&locale=en" alt="Diremu" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Diremu&" alt="Diremu" /></p>
