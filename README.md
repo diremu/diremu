@@ -3,7 +3,9 @@
 Hi, My name is Diremu and i'm a full stack developer with 3 years of experience in frontend development and 2 years in backend development. I am also a graduate of Computer Science from Landmark university (Nov 2026) and i'm happy to help.
 
 <img src="https://komarev.com/ghpvc/?username=diremu&color=0e75b6&style=for-the-badge&abbreviated=true" alt="Diremu" />
+
 ## About Me
+
 I started my dev journey learning how to build basic pages with HTML and design buttons and text. 3 years later and I've moved from that to designing full stack apps and handling real user workload. I've partaken in several internships so I understand the art of collaboration and effective communication within a team. I'm currently learning the following techs to improve myself:
 
 - I'm currently learning SASS to expand my CSS knowledge.
